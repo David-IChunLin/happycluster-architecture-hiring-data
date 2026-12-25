@@ -1,0 +1,211 @@
+{
+  "profile": "tabular-data-package",
+  "name": "happycluster-architecture-hiring-benchmark",
+  "title": "HappyCluster Architecture Hiring Benchmark Dataset",
+  "description": "Open CC-BY 4.0 quarterly aggregate dataset of architecture & spatial design hiring volume, city demand, software mentions, AI mention rates, and stated annual salary percentiles. Contains strictly aggregated counts — no raw job ad text, emails, photos, or embeddings.",
+  "version": "2026.4",
+  "created": "2026-12-25",
+  "homepage": "https://www.happycluster.xyz/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HappyCluster Architecture Hiring Market Data",
+      "path": "https://www.happycluster.xyz/data"
+    },
+    {
+      "title": "HappyCluster Methodology",
+      "path": "https://www.happycluster.xyz/methodology"
+    }
+  ],
+  "resources": [
+    {
+      "name": "monthly_hiring_volume",
+      "title": "Monthly Architecture Hiring Volume (2026)",
+      "path": "data/latest/monthly_hiring_volume.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "total_ads",
+            "type": "string"
+          },
+          {
+            "name": "distinct_studios",
+            "type": "string"
+          },
+          {
+            "name": "full_body_ads",
+            "type": "string"
+          },
+          {
+            "name": "archinect_ads",
+            "type": "string"
+          },
+          {
+            "name": "dezeen_ads",
+            "type": "string"
+          },
+          {
+            "name": "gooood_ads",
+            "type": "string"
+          },
+          {
+            "name": "verified_v2_ads",
+            "type": "string"
+          },
+          {
+            "name": "is_partial_month",
+            "type": "string"
+          },
+          {
+            "name": "as_of_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "city_hiring_volume",
+      "title": "City Hiring Volume (Sep–Dec 2026, n >= 5)",
+      "path": "data/latest/city_hiring_volume.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "window",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "total_ads",
+            "type": "string"
+          },
+          {
+            "name": "distinct_studios",
+            "type": "string"
+          },
+          {
+            "name": "share_of_window_pct",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "software_skills_demand",
+      "title": "Software & CAD/BIM Tool Demand (Sep–Dec 2026, n >= 5)",
+      "path": "data/latest/software_skills_demand.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "window",
+            "type": "string"
+          },
+          {
+            "name": "tool",
+            "type": "string"
+          },
+          {
+            "name": "ads_mentioning",
+            "type": "string"
+          },
+          {
+            "name": "full_body_denominator",
+            "type": "string"
+          },
+          {
+            "name": "mention_share_pct",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "stated_salary_benchmarks",
+      "title": "Stated Annual Salary Percentiles by City (Sep–Dec 2026, n >= 5)",
+      "path": "data/latest/stated_salary_benchmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "window",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "sample_size_n",
+            "type": "string"
+          },
+          {
+            "name": "p25_annual",
+            "type": "string"
+          },
+          {
+            "name": "median_p50_annual",
+            "type": "string"
+          },
+          {
+            "name": "p75_annual",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai_mentions_monthly",
+      "title": "Monthly AI Mention Share in Architecture Job Ads (Sep–Dec 2026)",
+      "path": "data/latest/ai_mentions_monthly.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "full_body_ads",
+            "type": "string"
+          },
+          {
+            "name": "ai_mention_ads",
+            "type": "string"
+          },
+          {
+            "name": "ai_mention_pct",
+            "type": "string"
+          },
+          {
+            "name": "is_partial_month",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

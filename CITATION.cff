@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset, please cite it using the metadata below."
+title: "HappyCluster Architecture Hiring Benchmark Dataset"
+type: dataset
+version: "2026.4"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+url: "https://www.happycluster.xyz/data"
+repository-code: "https://github.com/David-IChunLin/happycluster-architecture-hiring-data"
+authors:
+  - name: "HappyCluster"
+    website: "https://www.happycluster.xyz"
+  - family-names: "Lin"
+    given-names: "David I-Chun"
+    website: "https://www.linkedin.com/in/i-chun-lin/"
+keywords:
+  - architecture
+  - spatial-design
+  - hiring
+  - salaries
+  - bim
+  - revit
+  - labor-market
+  - open-data
