@@ -1,15 +1,26 @@
 # HappyCluster Architecture Hiring Benchmark Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25674981.svg)](https://doi.org/10.5281/zenodo.25674981)
+
 Open **CC-BY 4.0** quarterly aggregate benchmark dataset tracking architecture & spatial design hiring volume, city demand, CAD/BIM software demand, AI mention rates, and stated annual salary percentiles — published by **[HappyCluster](https://www.happycluster.xyz/data)**.
 
-> **Release `v2026.4` (as of 2026-12-25)**
+> **Release `v2026.4.1` (as of 2026-12-25, Zenodo DOI archived)**
 > - **Full-year 2026 hiring volume:** `4,421` job listings tracked across Archinect, Dezeen Jobs, and Gooood (`2026-12` marked `is_partial_month=true`).
 > - **Verified Extractor `2.1+` window (`2026-09`–`2026-12`):** `1,213` unique ads across `851` canonical studios (`1,197` full-body text covered; `518` clean annual salary disclosures).
 
-- **Live interactive briefing:** https://www.happycluster.xyz/data
+- **Live interactive briefing:** https://www.happycluster.xyz/data#open-dataset
 - **Methodology & governance:** https://www.happycluster.xyz/methodology
 - **Live open roles (free):** https://www.happycluster.xyz/jobs
 - **Free AI-agent MCP server (`search_jobs`):** https://github.com/David-IChunLin/happycluster-mcp · https://www.happycluster.xyz/developers
+
+---
+
+## Mirrors & Archival
+
+- **Live Briefing (Canonical Publisher):** https://www.happycluster.xyz/data#open-dataset
+- **Zenodo Concept DOI (always latest):** https://doi.org/10.5281/zenodo.25674981 (`v2026.4.1`: https://zenodo.org/records/25674982)
+- **Hugging Face Datasets:** https://huggingface.co/datasets/IChunLin/happycluster-architecture-hiring-benchmark
+- **Kaggle Datasets:** https://www.kaggle.com/datasets/agentdavid/happycluster-architecture-hiring-benchmark-dataset
 
 ---
 
@@ -93,16 +104,17 @@ For live role links, studio profiles, and portfolio-to-studio visual matching, v
 
 ## Citation
 
-Licensed under **[CC-BY 4.0](./LICENSE)**. Attribution: link to **https://www.happycluster.xyz/data**.
+Licensed under **[CC-BY 4.0](./LICENSE)**. Attribution: link to **https://www.happycluster.xyz/data** and cite DOI **https://doi.org/10.5281/zenodo.25674981**.
 
 ```bibtex
 @dataset{happycluster_hiring_benchmark_2026_q4,
   author       = {{HappyCluster} and Lin, David I-Chun},
   title        = {HappyCluster Architecture Hiring Benchmark Dataset},
   year         = {2026},
-  version      = {2026.4},
-  publisher    = {HappyCluster},
-  url          = {https://www.happycluster.xyz/data},
-  note         = {GitHub release v2026.4, CC-BY 4.0}
+  version      = {2026.4.1},
+  publisher    = {HappyCluster / Zenodo},
+  doi          = {10.5281/zenodo.25674981},
+  url          = {https://doi.org/10.5281/zenodo.25674981},
+  note         = {Live briefing: https://www.happycluster.xyz/data (CC-BY 4.0)}
 }
 ```
